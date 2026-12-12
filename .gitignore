@@ -1,0 +1,10 @@
+# Never commit anyone's documents: only the empty folders are tracked.
+/1_upload_pdfs_here/*
+!/1_upload_pdfs_here/.gitkeep
+/2_compressed_pdfs/*
+!/2_compressed_pdfs/.gitkeep
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
